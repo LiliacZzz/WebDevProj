@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0b1220">
+    <title>Search movies — CineTrack</title>
+    <link rel="stylesheet" href="css/stylesheet.css">
+    <script src="js/api.js" defer></script>
+    <script src="js/app.js" defer></script>
+    <script src="js/search.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar page-shell" aria-label="Main navigation">
+            <a class="logo" href="index.html" aria-label="CineTrack home">Cine<span>Track</span></a>
+            <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="search.html" aria-current="page">Search</a></li>
+            <li><a href="movie.html">Movie Details</a></li>
+            <li><a href="watchlist.html">My Watchlist</a></li>
+            <li><a href="statistics.html">Statistics</a></li>
+            <li><a href="review.html">Reviews / Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="page-shell content-page">
+        <header class="page-intro">
+            <p class="eyebrow">Find something to watch</p>
+            <h1>Search movies</h1>
+            <p>Search by title or narrow your picks by genre.</p>
+        </header>
+
+        <form class="search-form" id="searchForm" role="search">
+            <div class="field">
+                <label for="movieQuery">Movie title</label>
+                <input id="movieQuery" name="q" type="search" placeholder="Try “Sinners”" autocomplete="off">
+            </div>
+            <div class="field">
+                <label for="genreFilter">Genre</label>
+                <select id="genreFilter" name="genre">
+                    <option value="">All genres</option>
+                    <option value="Comedy">Comedy</option>
+                    <option value="Horror">Horror</option>
+                </select>
+            </div>
+            <button class="button button-primary search-button" type="submit">Search</button>
+        </form>
+
+        <section class="results-section" aria-labelledby="resultsHeading">
+            <div class="section-heading">
+                <h2 id="resultsHeading">All movies</h2>
+                <p class="result-count" id="resultCount" aria-live="polite"></p>
+            </div>
+            <div class="movie-container" id="searchResults" aria-live="polite"></div>
+            <p class="empty-state" id="noResults" hidden>No movies match those filters. Try another title or genre.</p>
+        </section>
+    </main>
+
+    <footer class="site-footer page-shell">
+        <p>CineTrack <span aria-hidden="true">·</span> Keep good movies close.</p>
+    </footer>
+</body>
+</html>

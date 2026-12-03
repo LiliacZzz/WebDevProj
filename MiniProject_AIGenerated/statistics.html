@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineTrack | Statistics</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h1 class="logo">Cine<span>Track</span></h1>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="search.html">Search</a></li>
+            <li><a href="movie.html">Movie Details</a></li>
+            <li><a href="watchlist.html">My Watchlist</a></li>
+            <li><a href="statistics.html">Statistics</a></li>
+            <li><a href="review.html">Reviews / Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="page-container">
+    <h2>My <span>Statistics</span></h2>
+    
+    <section class="stats-grid">
+        <div class="stat-card">
+            <p>Total Movies</p>
+            <h3 id="total-movies">0</h3>
+        </div>
+        <div class="stat-card">
+            <p>Movies Watched</p>
+            <h3 id="watched-movies">0</h3>
+        </div>
+        <div class="stat-card">
+            <p>Not Watched</p>
+            <h3 id="unwatched-movies">0</h3>
+        </div>
+        <div class="stat-card">
+            <p>Completion</p>
+            <h3 id="completion-rate">0%</h3>
+        </div>
+    </section>
+    
+    <section class="progress-section">
+        <h3>Watchlist Progress</h3>
+        <div class="progress-background">
+            <div id="progress-bar"></div>
+        </div>
+        <p id="progress-text">0% of your watchlist completed</p>
+    </section>
+    
+    <section class="genre-section">
+        <h3>Your Movie Genres</h3>
+        <div id="genre-statistics"></div>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 CineTrack. All rights reserved.</p>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/statistics.js"></script>
+
+</body>
+</html>

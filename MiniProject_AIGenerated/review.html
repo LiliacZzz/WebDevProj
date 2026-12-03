@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0b1220">
+    <title>Reviews — CineTrack</title>
+    <link rel="stylesheet" href="css/stylesheet.css">
+    <script src="js/api.js" defer></script>
+    <script src="js/reviews.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar page-shell" aria-label="Main navigation">
+            <a class="logo" href="index.html" aria-label="CineTrack home">Cine<span>Track</span></a>
+            <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="search.html">Search</a></li>
+            <li><a href="movie.html">Movie Details</a></li>
+            <li><a href="watchlist.html">My Watchlist</a></li>
+            <li><a href="statistics.html">Statistics</a></li>
+            <li><a href="review.html" aria-current="page">Reviews</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="page-shell content-page">
+        <header class="page-intro">
+            <p class="eyebrow">Tell us what you think</p>
+            <h1>Community reviews</h1>
+            <p>Share a quick thought about CineTrack or a movie you enjoyed.</p>
+        </header>
+
+        <section class="form-panel" aria-labelledby="reviewFormHeading">
+            <h2 id="reviewFormHeading">Leave a review</h2>
+            <form id="reviewForm" class="review-form">
+                <div class="field">
+                    <label for="name">Your name</label>
+                    <input type="text" id="name" name="name" maxlength="60" autocomplete="name" required>
+                </div>
+                <div class="field">
+                    <label for="review">Your review</label>
+                    <textarea id="review" name="review" rows="4" maxlength="600" required></textarea>
+                    <small class="field-hint">Up to 600 characters.</small>
+                </div>
+                <button class="button button-primary" type="submit">Submit review</button>
+                <p class="form-message" id="reviewMessage" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+
+        <section class="reviews-list" aria-labelledby="reviewsHeading">
+            <div class="section-heading">
+                <h2 id="reviewsHeading">Recent reviews</h2>
+            </div>
+            <div class="review-list" id="reviewList"></div>
+            <p class="empty-state" id="noReviews" hidden>There are no reviews yet. Be the first to share one.</p>
+        </section>
+    </main>
+
+    <footer class="site-footer page-shell">
+        <p>CineTrack <span aria-hidden="true">·</span> Keep good movies close.</p>
+    </footer>
+</body>
+</html>

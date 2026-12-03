@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>CineTrack | Movie Details</title>
+    
+</head>
+
+<body>
+    
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">Cine<span>Track</span></h1>
+                
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="search.html">Search</a></li>
+                <li><a href="movie.html" class="active">Movie Details</a></li>
+                <li><a href="watchlist.html">My Watchlist</a></li>
+                <li><a href="statistics.html">Statistics</a></li>
+                <li><a href="review.html">Reviews / Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main class="movie-page">
+        
+        <h2 class="page-heading">Movie Details</h2>
+        <section class="movie-details">
+            
+            <div class="movie-poster">
+                <img
+                    src ="images/FallGuy.jpg"
+                    alt="Fall Guy"
+                    id="movie-poster"
+                >
+            </div>
+            
+            <div class="movie-information">
+                
+                <h1 id="movie-title">Fall Guy</h1>
+                
+                <p class="movie-year" id="movie-year">
+                    2024
+                </p>
+                
+                <p>
+                    <strong>Genre:</strong>
+                    <span id="movie-genre">Action, Comedy</span>
+                </p>
+                
+                <p>
+                    <strong>IMDb Rating:</strong>
+                    <span id="imdb-rating">6.8/10</span>
+                </p>
+                
+                <h3>Plot Summary</h3>
+                
+                <p id="movie-plot">
+                    A stuntman, fresh off an almost career-ending accident, 
+                    has to track down a missing movie star, 
+                    solve a conspiracy and try to win back the love 
+                    of his life while still doing his day job.
+                </p>
+                
+                <button id="add-watchlist">
+                    + Add to Watchlist
+                </button>
+                
+            </div>
+            
+        </section>
+        
+        <section class="personal-rating">
+            
+            <h2>Rate This Movie</h2>
+            <p>How would you rate this movie?</p>
+            
+ <form id="rating-form">
+     
+    <p>Your Rating:</p>
+     
+    <label>
+        <input type="radio" name="rating" value="1" required>
+        1 - Poor
+    </label>
+     
+    <label>
+        <input type="radio" name="rating" value="2">
+        2 - Fair
+    </label>
+     
+    <label>
+        <input type="radio" name="rating" value="3">
+        3 - Good
+    </label>
+     
+    <label>
+        <input type="radio" name="rating" value="4">
+        4 - Very Good
+    </label>
+     
+    <label>
+        <input type="radio" name="rating" value="5">
+        5 - Excellent
+    </label>
+     
+    <button type="submit">Submit Rating</button>
+
+</form>
+
+<p id="rating-message"></p>
+            
+        </section>
+        
+    </main>
+    
+    <footer>
+        <p>&copy; 2026 CineTrack. All rights reserved.</p>
+    </footer>
+    
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/movie.js"></script>
+    
+</body>
+</html>
+

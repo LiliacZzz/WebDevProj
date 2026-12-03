@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineTrack | My Watchlist</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h1 class="logo">Cine<span>Track</span></h1>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="search.html">Search</a></li>
+            <li><a href="movie.html">Movie Details</a></li>
+            <li><a href="watchlist.html" class="active">My Watchlist</a></li>
+            <li><a href="statistics.html">Statistics</a></li>
+            <li><a href="review.html">Reviews / Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="page-container">
+    <h2>My <span>Watchlist</span></h2>
+
+    <section class="watchlist-controls">
+        <div class="status-buttons">
+            <button class="status-btn active" data-status="all">All</button>
+            <button class="status-btn" data-status="unwatched">Not Watched</button>
+            <button class="status-btn" data-status="watched">Watched</button>
+        </div>
+        
+        <select id="genre-filter">
+            <option value="all">All Genres</option>
+            <option value="Action">Action</option>
+            <option value="Comedy">Comedy</option>
+            <option value="Drama">Drama</option>
+            <option value="Sci-Fi">Sci-Fi</option>
+            <option value="Horror">Horror</option>
+        </select>
+    </section>
+    
+    <h3 id="movie-count">My Movies</h3>
+    bgg hn<div id="watchlist-movies" class="movie-container"></div>
+</main>
+
+<footer>
+    <p>&copy; 2026 CineTrack. All rights reserved.</p>
+</footer>
+
+<script src="js/storage.js"></script>
+<script src="js/watchlist.js"></script>
+
+</body>
+
+</html>

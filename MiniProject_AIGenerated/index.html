@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0b1220">
+    <meta name="description" content="Discover movies and keep track of what you want to watch with CineTrack.">
+    <title>CineTrack — Find your next favorite</title>
+    <link rel="stylesheet" href="css/stylesheet.css">
+    <script src="js/api.js" defer></script>
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+    
+    <header class="site-header">
+        <nav class="navbar page-shell" aria-label="Main navigation">
+            <a class="logo" href="index.html" aria-label="CineTrack home">Cine<span>Track</span></a>
+            <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="search.html">Search</a></li>
+            <li><a href="movie.html">Movie Details</a></li>
+            <li><a href="watchlist.html">My Watchlist</a></li>
+            <li><a href="statistics.html">Statistics</a></li>
+            <li><a href="review.html">Reviews / Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero page-shell">
+            <p class="eyebrow">Your next movie night starts here</p>
+            <h1>Find a film worth staying in for.</h1>
+            <p class="hero-copy">Explore picks, save movies for later, and keep your watchlist close.</p>
+            <a class="button button-primary" href="search.html">Explore movies</a>
+        </section>
+
+        <div class="page-shell catalog">
+            <section class="movie-section" data-genre="Comedy" aria-labelledby="comedy-heading">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">Browse by mood</p>
+                        <h2 id="comedy-heading">Comedy</h2>
+                    </div>
+                    <a class="text-link" href="search.html?genre=Comedy">See all comedy</a>
+                </div>
+                <div class="movie-container" data-movie-list></div>
+            </section>
+
+            <section class="movie-section" data-genre="Horror" aria-labelledby="horror-heading">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">For a little suspense</p>
+                        <h2 id="horror-heading">Horror</h2>
+                    </div>
+                    <a class="text-link" href="search.html?genre=Horror">See all horror</a>
+                </div>
+                <div class="movie-container" data-movie-list></div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer page-shell">
+        <p>CineTrack <span aria-hidden="true">·</span> Keep good movies close.</p>
+    </footer>
+</body>
+</html>
